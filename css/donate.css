@@ -132,6 +132,14 @@
 
 }
 
+#donate_guide .donate-gif-item {
+
+	flex: 0 1 640px;
+
+	max-width: 100%;
+
+}
+
 .donate-payment-item img {
 
 	display: block;
