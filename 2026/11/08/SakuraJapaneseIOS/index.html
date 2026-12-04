@@ -203,7 +203,7 @@
 <!-- JiaThis Button END -->
 
   
-      <! -- 添加捐赠图标 -->
+      <!-- 文章打赏入口 -->
 <div class ="post-donate">
     <div id="donate_board" class="donate_bar center">
         <a id="btn_donate" class="btn_donate" href="javascript:;" title="打赏"></a>
@@ -213,24 +213,15 @@
         </span>
         <br>
       </div>  
-    <div id="donate_guide" class="donate_bar center hidden" >
-        <!-- 方式一：
-            ![](http://file.youqian.tech/2018/07/16/818aaf3940fcb81b80cec7fb39bcb0b2.png)
-            ![](http://file.youqian.tech/2018/07/16/b1be33f440b853398031437a9276fa90.png)
-         -->
-        <!-- 方式二；
-            step1：在_config.yml中添加配置
-                Alipay: /img/Alipay.jpg
-                WeChatpay: /img/WeChatpay.jpg
-            step2：此处两张图片的路径分别设置为如下
-                <img src="<%- theme.root_url %><%=theme.Alipay%>"
-                <img src="<%- theme.root_url %><%=theme.WeChatpay%>"
-        -->
-        <!-- 支付宝打赏图案 
-        <img src="http://file.youqian.tech/2018/07/16/818aaf3940fcb81b80cec7fb39bcb0b2.png" alt="支付宝打赏"> -->
-        <!-- 微信打赏图案 -->
-        <img src="https://img-blog.csdnimg.cn/20210702142439991.gif#pic_center" alt="微信打赏">
-        <!-- http://file.youqian.tech/2018/07/18/eab5047440cd874780e4ea4c3653830c.gif -->
+    <div id="donate_guide" class="donate_bar center donate-payment-list hidden">
+        <figure class="donate-payment-item">
+            <img src="/images/pay/ic_ali_pay.jpg" alt="支付宝收款码">
+            <figcaption>支付宝</figcaption>
+        </figure>
+        <figure class="donate-payment-item">
+            <img src="/images/pay/ic_we_chat.jpg" alt="微信收款码">
+            <figcaption>微信支付</figcaption>
+        </figure>
     </div>
     <script type="text/javascript">
         document.getElementById('btn_donate').onclick = function(){
@@ -239,7 +230,6 @@
         }
     </script>
 </div>
-<! -- 添加捐赠图标 -->
 
   
 
@@ -392,29 +382,29 @@ var isTriggerAnalytics = !( true && isIgnoreHost );
   var backgroundImages = [];
   
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165855273.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/63-1Z62514231GA.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165352936.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/69658730_p0.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165609260.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/992bf1854056db8980f55aef3713099f.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165416450.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/9d24c5c26a021624e7aeb3389faa5033.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165737356.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/beijing.png');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165101275.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/ic_banner_4.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165645358.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/Konachan.com%20-%20352523%20sample.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629170503299.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/pcb.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629165810417.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/QQ%E5%9B%BE%E7%89%8720191002215730.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629170351635.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/QQ%E5%9B%BE%E7%89%8720210505110235.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629170421272.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/windows01.jpg');
     
-      backgroundImages.push('https://img-blog.csdnimg.cn/20210629170330974.jpg?type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xfMjAxNjA3,size_16,color_FFFFFF,t_70#pic_center');
+      backgroundImages.push('/images/%60background%60/yande.re%20550285%20sample%20ass%20kousaka_kirino%20ore_no_imouto_ga_konnani_kawaii_wake_ga_nai%20tagme.jpg');
     
   
   $('#post').each(function(i){
